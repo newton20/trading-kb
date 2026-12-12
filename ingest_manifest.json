@@ -380,5 +380,55 @@
     ],
     "fetched_at": "2026-12-12T05:19:22.018Z",
     "replies_fetched": 2
+  },
+  "https://x.com/0xvacola/status/2130795768868925524": {
+    "status": "fetched",
+    "file": "raw/0xvacola-2130795768868925524.md",
+    "type": "tweet",
+    "source_method": "x_api_v2_note_tweet_text",
+    "links_found": [
+      "http://Predict.fun"
+    ],
+    "fetched_at": "2026-12-12T15:25:27.605Z",
+    "replies_fetched": 12
+  },
+  "https://x.com/0xyanni/status/2130629574853829062": {
+    "status": "fetched",
+    "file": "raw/0xyanni-2130629574853829062.md",
+    "type": "tweet",
+    "source_method": "x_api_v2_note_tweet_text",
+    "links_found": [
+      "https://polymarket.com/?via=bnAzQhn",
+      "https://polymarket.com/@x6916cc00aa1c3e75ecf4081df7cae7d2f3592fd4?via=bnAzQhn"
+    ],
+    "fetched_at": "2026-12-12T15:25:28.897Z",
+    "replies_fetched": 13
+  },
+  "https://x.com/WildTraderB/status/2130564493252215112": {
+    "status": "fetched",
+    "file": "raw/WildTraderB-2130564493252215112.md",
+    "type": "tweet",
+    "source_method": "x_api_v2_note_tweet_text",
+    "links_found": [],
+    "fetched_at": "2026-12-12T15:25:30.075Z",
+    "replies_fetched": 2
+  },
+  "https://x.com/warrengg_/status/2131439629257642025": {
+    "status": "fetched",
+    "file": "raw/warrengg_-2131439629257642025.md",
+    "type": "tweet",
+    "source_method": "x_api_v2_note_tweet_text",
+    "links_found": [],
+    "fetched_at": "2026-12-12T15:25:30.961Z",
+    "replies_fetched": 11
+  },
+  "https://x.com/dylancookquant/status/2131116426891321363": {
+    "status": "fetched",
+    "file": "raw/dylancookquant-2131116426891321363.md",
+    "type": "tweet",
+    "source_method": "x_api_v2_text",
+    "links_found": [],
+    "fetched_at": "2026-12-12T15:25:31.673Z",
+    "replies_fetched": 1
   }
 }
