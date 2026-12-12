@@ -326,5 +326,59 @@
     ],
     "fetched_at": "2026-12-11T07:08:51.015Z",
     "replies_fetched": 9
+  },
+  "https://x.com/gaserdgg/status/2131346400856178778": {
+    "status": "fetched",
+    "file": "raw/gaserdgg-2131346400856178778.md",
+    "type": "x_article",
+    "source_method": "x_api_v2_article_plain_text",
+    "links_found": [
+      "https://x.com/i/article/2131345334404067328"
+    ],
+    "fetched_at": "2026-12-12T05:19:17.703Z",
+    "replies_fetched": 2
+  },
+  "https://x.com/gaserdgg/status/2130949959415480371": {
+    "status": "fetched",
+    "file": "raw/gaserdgg-2130949959415480371.md",
+    "type": "x_article",
+    "source_method": "x_api_v2_article_plain_text",
+    "links_found": [
+      "https://x.com/i/article/2130947882970677248"
+    ],
+    "fetched_at": "2026-12-12T05:19:18.473Z",
+    "replies_fetched": 4
+  },
+  "https://x.com/0xvacola/status/2131284225462566914": {
+    "status": "fetched",
+    "file": "raw/0xvacola-2131284225462566914.md",
+    "type": "tweet",
+    "source_method": "x_api_v2_note_tweet_text",
+    "links_found": [
+      "https://www.google.com/search?q=x.com/0xvacola/status/2131016582440845319](https://www.google.com/search?q=x.com/0xvacola/status/2131016582440845319",
+      "https://www.google.com/knowledgegraphshares?q=x.com/0xvacola/status/2131016582440845319%5D(https://www.google.com/search%3Fq%3Dx.com/0xvacola/status/2131016582440845319"
+    ],
+    "fetched_at": "2026-12-12T05:19:19.715Z",
+    "replies_fetched": 7
+  },
+  "https://x.com/Mikocrypto11/status/2130965445398446268": {
+    "status": "fetched",
+    "file": "raw/Mikocrypto11-2130965445398446268.md",
+    "type": "tweet",
+    "source_method": "x_api_v2_note_tweet_text",
+    "links_found": [],
+    "fetched_at": "2026-12-12T05:19:21.221Z",
+    "replies_fetched": 1
+  },
+  "https://x.com/pingyujc/status/2131176003246731623": {
+    "status": "fetched",
+    "file": "raw/pingyujc-2131176003246731623.md",
+    "type": "x_article",
+    "source_method": "x_api_v2_article_plain_text",
+    "links_found": [
+      "https://x.com/i/article/2131171294389686274"
+    ],
+    "fetched_at": "2026-12-12T05:19:22.018Z",
+    "replies_fetched": 2
   }
 }

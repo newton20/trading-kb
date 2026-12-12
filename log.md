@@ -72,3 +72,9 @@ Append-only log of all ingest, compile, and query operations.
 - **2026-12-11T07:12:29.536Z** — Re-fetched tweet via x_api_v2_note_tweet_text: https://x.com/jasperbellx/status/2125289953483698663 → raw/jasperbellx-2125289953483698663.md (11 replies)
 - **2026-12-11T07:12:33.967Z** — Re-fetched tweet via x_api_v2_note_tweet_text: https://x.com/WildTraderB/status/2128757612770710011 → raw/WildTraderB-2128757612770710011.md (1 replies)
 - **2026-12-11T07:12:33.970Z** — Batch ingest complete: 3 fetched, 0 skipped, 0 failed from 3 URLs
+- **2026-12-12T05:19:17.703Z** — Ingested X Article via x_api_v2_article_plain_text: https://x.com/gaserdgg/status/2131346400856178778 → raw/gaserdgg-2131346400856178778.md (2 replies)
+- **2026-12-12T05:19:18.473Z** — Ingested X Article via x_api_v2_article_plain_text: https://x.com/gaserdgg/status/2130949959415480371 → raw/gaserdgg-2130949959415480371.md (4 replies)
+- **2026-12-12T05:19:19.715Z** — Ingested tweet via x_api_v2_note_tweet_text: https://x.com/0xvacola/status/2131284225462566914 → raw/0xvacola-2131284225462566914.md (7 replies)
+- **2026-12-12T05:19:21.221Z** — Ingested tweet via x_api_v2_note_tweet_text: https://x.com/Mikocrypto11/status/2130965445398446268 → raw/Mikocrypto11-2130965445398446268.md (1 replies)
+- **2026-12-12T05:19:22.018Z** — Ingested X Article via x_api_v2_article_plain_text: https://x.com/pingyujc/status/2131176003246731623 → raw/pingyujc-2131176003246731623.md (2 replies)
+- **2026-12-12T05:19:22.019Z** — Batch ingest complete: 5 fetched, 0 skipped, 0 failed from 5 URLs
