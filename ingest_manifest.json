@@ -1109,5 +1109,60 @@
     ],
     "fetched_at": "2026-12-25T15:25:32.450Z",
     "replies_fetched": 34
+  },
+  "https://x.com/VelvetSoul/status/2136389045336899884": {
+    "status": "fetched",
+    "file": "raw/VelvetSoul-2136389045336899884.md",
+    "type": "tweet",
+    "source_method": "x_api_v2_note_tweet_text",
+    "links_found": [
+      "https://x.com/VelvetSoul/status/2135669529447453033",
+      "https://x.com/VelvetSoul/status/2136019337911718377",
+      "https://twitter.com/i/status/2136019337911718377"
+    ],
+    "fetched_at": "2026-12-26T15:25:38.297Z",
+    "replies_fetched": 21
+  },
+  "https://x.com/Oliver_Asyou/status/2136498392746627128": {
+    "status": "fetched",
+    "file": "raw/Oliver_Asyou-2136498392746627128.md",
+    "type": "tweet",
+    "source_method": "x_api_v2_note_tweet_text",
+    "links_found": [
+      "https://twitter.com/i/status/2136450377738547325"
+    ],
+    "fetched_at": "2026-12-26T15:25:39.355Z",
+    "replies_fetched": 30
+  },
+  "https://x.com/jigu_btc/status/2136820271575417084": {
+    "status": "fetched",
+    "file": "raw/jigu_btc-2136820271575417084.md",
+    "type": "tweet",
+    "source_method": "x_api_v2_note_tweet_text",
+    "links_found": [],
+    "fetched_at": "2026-12-26T15:25:40.237Z",
+    "replies_fetched": 5
+  },
+  "https://x.com/0xvacola/status/2136791132684362198": {
+    "status": "fetched",
+    "file": "raw/0xvacola-2136791132684362198.md",
+    "type": "tweet",
+    "source_method": "x_api_v2_note_tweet_text",
+    "links_found": [
+      "http://arbterminal.net/pricing"
+    ],
+    "fetched_at": "2026-12-26T15:25:41.058Z",
+    "replies_fetched": 3
+  },
+  "https://x.com/0xyanni/status/2136477579452502146": {
+    "status": "fetched",
+    "file": "raw/0xyanni-2136477579452502146.md",
+    "type": "tweet",
+    "source_method": "x_api_v2_note_tweet_text",
+    "links_found": [
+      "https://polymarket.com/profile/0x484e5213d4b75147fd92a0df0e8c7bbcc2ce8e9c?via=bnAzQhn"
+    ],
+    "fetched_at": "2026-12-26T15:25:42.074Z",
+    "replies_fetched": 12
   }
 }
