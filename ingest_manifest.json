@@ -1449,5 +1449,56 @@
     ],
     "fetched_at": "2027-01-01T15:25:30.720Z",
     "replies_fetched": 1
+  },
+  "https://x.com/zuoti666/status/2139264915353301472": {
+    "status": "fetched",
+    "file": "raw/zuoti666-2139264915353301472.md",
+    "type": "tweet",
+    "source_method": "x_api_v2_note_tweet_text",
+    "links_found": [],
+    "fetched_at": "2027-01-02T15:25:26.946Z",
+    "replies_fetched": 1
+  },
+  "https://x.com/herman_m8/status/2139322112082903479": {
+    "status": "fetched",
+    "file": "raw/herman_m8-2139322112082903479.md",
+    "type": "tweet",
+    "source_method": "x_api_v2_note_tweet_text",
+    "links_found": [
+      "https://polymarket.com/@Do-Not-Redeem?via=henrikh"
+    ],
+    "fetched_at": "2027-01-02T15:25:28.185Z",
+    "replies_fetched": 3
+  },
+  "https://x.com/0xvacola/status/2139361077154472258": {
+    "status": "fetched",
+    "file": "raw/0xvacola-2139361077154472258.md",
+    "type": "tweet",
+    "source_method": "x_api_v2_note_tweet_text",
+    "links_found": [],
+    "fetched_at": "2027-01-02T15:25:28.996Z",
+    "replies_fetched": 0
+  },
+  "https://x.com/VoidReader_/status/2139359274702701038": {
+    "status": "fetched",
+    "file": "raw/VoidReader_-2139359274702701038.md",
+    "type": "tweet",
+    "source_method": "x_api_v2_note_tweet_text",
+    "links_found": [
+      "https://twitter.com/voidreader_/status/2134651279792099613"
+    ],
+    "fetched_at": "2027-01-02T15:25:30.016Z",
+    "replies_fetched": 9
+  },
+  "https://x.com/0xvacola/status/2139257444438089992": {
+    "status": "fetched",
+    "file": "raw/0xvacola-2139257444438089992.md",
+    "type": "tweet",
+    "source_method": "x_api_v2_note_tweet_text",
+    "links_found": [
+      "https://twitter.com/PolymarketDevs/status/2139064206544507303"
+    ],
+    "fetched_at": "2027-01-02T15:25:30.857Z",
+    "replies_fetched": 13
   }
 }
